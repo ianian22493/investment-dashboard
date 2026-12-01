@@ -3859,6 +3859,138 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
 <div class="fk-report-wrap">
   <div class="fk-header">
     <div>
+      <div class="fk-edition">第 17 期</div>
+      <div class="fk-district-name">中央區</div>
+    </div>
+    <div class="fk-header-date">2026-12-01</div>
+  </div>
+  <div class="fk-spots-grid">
+    <div class="fk-spot">
+      <div class="fk-spot-num">01</div>
+      <div class="fk-spot-name">大濠公園</div>
+      <div class="fk-spot-note">優雅水岸綠意，頂級住宅區首選</div>
+      <div class="fk-spot-price">6,500万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">02</div>
+      <div class="fk-spot-name">藥院</div>
+      <div class="fk-spot-note">時尚小店林立，生活機能與質感兼備</div>
+      <div class="fk-spot-price">5,200万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">03</div>
+      <div class="fk-spot-name">六本松</div>
+      <div class="fk-spot-note">再開發完成區，司法學術文教氛圍濃</div>
+      <div class="fk-spot-price">4,500万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+  </div>
+    <div class="fk-charts-row">
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">📈 近5年均價走勢（萬円/㎡）</div>
+        <canvas id="fkTrendChart17" height="180"></canvas>
+      </div>
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">🏘 推薦地段 70㎡ 參考價（萬円）</div>
+        <canvas id="fkSpotChart17" height="180"></canvas>
+      </div>
+    </div>
+    <script>
+    window.__fkCharts = window.__fkCharts || {};
+    window.__fkCharts["fkTrendChart17"] = {
+      type: "line",
+      data: { labels: ["2020", "2021", "2022", "2023", "2024"], datasets: [{
+        label: "均價（萬円/㎡）", data: [65, 72, 80, 91, 105],
+        borderColor: "#388bfd", backgroundColor: "rgba(56,139,253,0.12)",
+        tension: 0.3, fill: true, pointRadius: 4, pointBackgroundColor: "#388bfd"
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" }, beginAtZero: false } } }
+    };
+    window.__fkCharts["fkSpotChart17"] = {
+      type: "bar",
+      data: { labels: ["\u5927\u6fe0\u516c\u5712", "\u85e5\u9662", "\u516d\u672c\u677e"], datasets: [{
+        label: "70㎡（萬円）", data: [6500, 5200, 4500],
+        backgroundColor: ["rgba(56,139,253,0.7)","rgba(63,185,80,0.7)","rgba(210,153,34,0.7)"],
+        borderRadius: 6
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { display: false } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" },
+                         min: Math.max(0, Math.min(...[6500, 5200, 4500]) - 500) } } }
+    };
+    (function(){
+      ["fkTrendChart17", "fkSpotChart17"].forEach(function(id) {
+        var c = document.getElementById(id);
+        if (c && !Chart.getChart(c)) new Chart(c, window.__fkCharts[id]);
+      });
+    })();
+    </script>
+    <div class="fk-presale-section">
+      <div class="fk-section-label">🏗 預售屋動態</div>
+      <div class="fk-presale-grid">
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">ザ・ライオンズ大濠公園</span>
+          <span class="fk-presale-status fk-status-sale">銷售中</span>
+        </div>
+        <div class="fk-presale-loc">📍 大濠公園站・徒步4分</div>
+        <div class="fk-presale-price">💴 7,500〜15,000 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2025年08月預定</div>
+        <div class="fk-presale-note">水岸第一排稀有釋出，高級地標型預售案</div>
+      </div>
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">オープンレジデンシャル藥院 GRAND</span>
+          <span class="fk-presale-status fk-status-soon">即將登場</span>
+        </div>
+        <div class="fk-presale-loc">📍 藥院大通站・徒步3分</div>
+        <div class="fk-presale-price">💴 4,800〜8,500 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2026年02月預定</div>
+        <div class="fk-presale-note">精華區精品公寓，適合單身或小家庭高質感自住</div>
+      </div>
+      </div>
+      <div class="fk-presale-note-row">💡 預售屋比中古屋貴約30-40%。核心區保值性極佳，預算充裕者值得直上預售屋。</div>
+    </div>
+  <div class="fk-ai-section">
+    <div class="fk-ai-lead">天神大升級帶動房價，捷運綠線公車網絡發達，結合大濠公園綠意與藥院文青美食，生活機能全獲勝。</div>
+    <div class="fk-pros-cons">
+      <div class="fk-pros">
+        <div class="fk-pc-title">優勢</div>
+        <div class="fk-item">天神Big Bang再開發帶來巨大保值與增值潛力</div>
+        <div class="fk-item">生活機能強大，飲食購物與醫療資源皆為福岡之冠</div>
+        <div class="fk-item">治安良好且文教氣息濃，對台灣移民適應力最高</div>
+      </div>
+      <div class="fk-cons">
+        <div class="fk-pc-title">風險</div>
+        <div class="fk-item">價格為福岡最高昂區，入手門檻與持有稅金較高</div>
+        <div class="fk-item">繁華街周邊車流量大且夜晚較喧鬧，需留意選址</div>
+      </div>
+    </div>
+    <div class="fk-budget-box"><strong>3,000万円 建議：</strong>3,000萬預算在中央區無法購買預售屋或新築；建議轉看屋齡20-30年、約35-45㎡的中古公寓較為切實。</div>
+    <div class="fk-ai-footer">
+      <span>🤖 房價為 AI 推估（非即時實價，僅供長期規劃參考），實際行情請向當地仲介確認</span>
+      <span class="fk-next">▶ 下期：第18期：博多區（福岡交通樞紐與門戶）</span>
+    </div>
+  </div>
+</div>
+    <!-- FK_CARD_END -->
+    <div class="fk-history">
+      <!-- FK_HIST_START -->
+      <div class="fk-hist-entry" id="fk-hist-16">
+        <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-16')">
+          <span class="fk-hist-edition">第 16 期</span>
+          <span class="fk-hist-name">福岡市購屋指南</span>
+          <span class="fk-hist-date">2026-11-17</span>
+          <span class="fk-hist-toggle" id="fk-hist-16-toggle">▶</span>
+        </div>
+        <div class="fk-hist-detail" id="fk-hist-16-detail">
+<div class="fk-report-wrap">
+  <div class="fk-header">
+    <div>
       <div class="fk-edition">第 16 期</div>
       <div class="fk-district-name">福岡市購屋指南</div>
     </div>
@@ -3977,9 +4109,8 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
     </div>
   </div>
 </div>
-    <!-- FK_CARD_END -->
-    <div class="fk-history">
-      <!-- FK_HIST_START -->
+        </div>
+      </div>
       <div class="fk-hist-entry" id="fk-hist-15">
         <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-15')">
           <span class="fk-hist-edition">第 15 期</span>
