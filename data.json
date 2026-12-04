@@ -1,112 +1,112 @@
 {
-  "updated_at": "2026-12-04 09:45",
+  "updated_at": "2026-12-04 18:28",
   "us": {
     "AMZN": {
       "price": 258.78,
-      "change": -1.87,
-      "pct": -0.72,
-      "state": "CLOSED"
+      "change": 0.3014,
+      "pct": 0.12,
+      "state": "PRE"
     },
     "CAVA": {
       "price": 61.97,
-      "change": 3.2906,
-      "pct": 5.61,
-      "state": "CLOSED"
+      "change": 0.03,
+      "pct": 0.05,
+      "state": "PRE"
     },
     "CELH": {
       "price": 33.58,
-      "change": 2.7,
-      "pct": 8.74,
-      "state": "CLOSED"
+      "change": 0.05,
+      "pct": 0.15,
+      "state": "PRE"
     },
     "DRAM": {
       "price": 44.57,
-      "change": 3.05,
-      "pct": 7.35,
-      "state": "CLOSED"
+      "change": -0.95,
+      "pct": -2.09,
+      "state": "PRE"
     },
     "GOOGL": {
       "price": 291.71,
-      "change": 1.94,
-      "pct": 0.67,
-      "state": "CLOSED"
+      "change": -0.035,
+      "pct": -0.01,
+      "state": "PRE"
     },
     "MSFT": {
       "price": 467.11,
-      "change": -5.12,
-      "pct": -1.08,
-      "state": "CLOSED"
+      "change": 0.53,
+      "pct": 0.11,
+      "state": "PRE"
     },
     "NVDA": {
       "price": 150.57,
-      "change": 0.6685,
-      "pct": 0.45,
-      "state": "CLOSED"
+      "change": 1.0749,
+      "pct": 0.72,
+      "state": "PRE"
     },
     "ONDS": {
       "price": 4.45,
-      "change": 0.14,
-      "pct": 3.25,
-      "state": "CLOSED"
+      "change": -0.0026,
+      "pct": -0.06,
+      "state": "PRE"
     },
     "RBRK": {
       "price": 118.74,
-      "change": 18.54,
-      "pct": 18.5,
-      "state": "CLOSED"
+      "change": 0.0485,
+      "pct": 0.04,
+      "state": "PRE"
     },
     "SOUN": {
       "price": 3.26,
-      "change": 0.11,
-      "pct": 3.49,
-      "state": "CLOSED"
+      "change": -0.02,
+      "pct": -0.61,
+      "state": "PRE"
     },
     "TSLA": {
       "price": 424.76,
-      "change": 3.0228,
-      "pct": 0.72,
-      "state": "CLOSED"
+      "change": 1.81,
+      "pct": 0.43,
+      "state": "PRE"
     },
     "ZS": {
       "price": 302.75,
-      "change": 42.3487,
-      "pct": 16.26,
-      "state": "CLOSED"
+      "change": -1.75,
+      "pct": -0.57,
+      "state": "PRE"
     },
     "BROS": {
       "price": 36.43,
-      "change": 0.39,
-      "pct": 1.08,
-      "state": "CLOSED"
+      "change": -0.07,
+      "pct": -0.19,
+      "state": "PRE"
     },
     "CRH": {
       "price": 96.44,
       "change": 2.58,
       "pct": 2.75,
-      "state": "CLOSED"
+      "state": "PRE"
     },
     "AVGO": {
       "price": 344.08,
-      "change": 9.63,
-      "pct": 2.88,
-      "state": "CLOSED"
+      "change": -1.2,
+      "pct": -0.35,
+      "state": "PRE"
     },
     "GRAB": {
       "price": 2.83,
-      "change": -0.0196,
-      "pct": -0.69,
-      "state": "CLOSED"
+      "change": 0.008,
+      "pct": 0.28,
+      "state": "PRE"
     },
     "NU": {
       "price": 12.16,
-      "change": -0.3,
-      "pct": -2.41,
-      "state": "CLOSED"
+      "change": -0.02,
+      "pct": -0.16,
+      "state": "PRE"
     }
   },
-  "jpy_twd": 0.2066,
-  "jpy_buy": 0.2029,
-  "jpy_sell": 0.2066,
+  "jpy_twd": 0.2072,
+  "jpy_buy": 0.2035,
+  "jpy_sell": 0.2072,
   "jpy_savings": 800000,
   "jpy_monthly_estimate": 50000,
   "jpy_taisho_discount": 0.0006,
@@ -408,8 +408,8 @@
     },
     {
       "date": "2026-12-04",
-      "buy": 0.2029,
-      "sell": 0.2066
+      "buy": 0.2035,
+      "sell": 0.2072
     }
   ],
   "usd_twd": 32.9386,
