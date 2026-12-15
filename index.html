@@ -3859,6 +3859,138 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
 <div class="fk-report-wrap">
   <div class="fk-header">
     <div>
+      <div class="fk-edition">第 18 期</div>
+      <div class="fk-district-name">早良區</div>
+    </div>
+    <div class="fk-header-date">2026-12-15</div>
+  </div>
+  <div class="fk-spots-grid">
+    <div class="fk-spot">
+      <div class="fk-spot-num">01</div>
+      <div class="fk-spot-name">西新</div>
+      <div class="fk-spot-note">區域核心商圈，生活極便利且具增值潛力</div>
+      <div class="fk-spot-price">4,200万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">02</div>
+      <div class="fk-spot-name">藤崎</div>
+      <div class="fk-spot-note">早良區役所所在地，文教氣息濃居名列前茅</div>
+      <div class="fk-spot-price">3,500万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">03</div>
+      <div class="fk-spot-name">室見</div>
+      <div class="fk-spot-note">房價相對親民，河畔環境宜人且緊鄰地鐵</div>
+      <div class="fk-spot-price">2,900万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+  </div>
+    <div class="fk-charts-row">
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">📈 近5年均價走勢（萬円/㎡）</div>
+        <canvas id="fkTrendChart18" height="180"></canvas>
+      </div>
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">🏘 推薦地段 70㎡ 參考價（萬円）</div>
+        <canvas id="fkSpotChart18" height="180"></canvas>
+      </div>
+    </div>
+    <script>
+    window.__fkCharts = window.__fkCharts || {};
+    window.__fkCharts["fkTrendChart18"] = {
+      type: "line",
+      data: { labels: ["2020", "2021", "2022", "2023", "2024"], datasets: [{
+        label: "均價（萬円/㎡）", data: [43, 46, 50, 55, 60],
+        borderColor: "#388bfd", backgroundColor: "rgba(56,139,253,0.12)",
+        tension: 0.3, fill: true, pointRadius: 4, pointBackgroundColor: "#388bfd"
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" }, beginAtZero: false } } }
+    };
+    window.__fkCharts["fkSpotChart18"] = {
+      type: "bar",
+      data: { labels: ["\u897f\u65b0", "\u85e4\u5d0e", "\u5ba4\u898b"], datasets: [{
+        label: "70㎡（萬円）", data: [4200, 3500, 2900],
+        backgroundColor: ["rgba(56,139,253,0.7)","rgba(63,185,80,0.7)","rgba(210,153,34,0.7)"],
+        borderRadius: 6
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { display: false } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" },
+                         min: Math.max(0, Math.min(...[4200, 3500, 2900]) - 500) } } }
+    };
+    (function(){
+      ["fkTrendChart18", "fkSpotChart18"].forEach(function(id) {
+        var c = document.getElementById(id);
+        if (c && !Chart.getChart(c)) new Chart(c, window.__fkCharts[id]);
+      });
+    })();
+    </script>
+    <div class="fk-presale-section">
+      <div class="fk-section-label">🏗 預售屋動態</div>
+      <div class="fk-presale-grid">
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">Brillia 西新 Place</span>
+          <span class="fk-presale-status fk-status-sale">銷售中</span>
+        </div>
+        <div class="fk-presale-loc">📍 西新站・徒步5分</div>
+        <div class="fk-presale-price">💴 3,800〜4,800 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2025年06月預定</div>
+        <div class="fk-presale-note">近地鐵與商店街，知名品牌建商打造高級住宅區</div>
+      </div>
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">MJR 室見 Riverfront</span>
+          <span class="fk-presale-status fk-status-soon">即将登場</span>
+        </div>
+        <div class="fk-presale-loc">📍 室見站・徒步7分</div>
+        <div class="fk-presale-price">💴 2,800〜3,400 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2025年11月預定</div>
+        <div class="fk-presale-note">JR九州開發，主打水岸景觀與3000萬價格帶</div>
+      </div>
+      </div>
+      <div class="fk-presale-note-row">💡 預售屋比中古屋貴約 25-30%，考慮自住品質與保值性，熱門站點預售屋仍具價值。</div>
+    </div>
+  <div class="fk-ai-section">
+    <div class="fk-ai-lead">地鐵機場線直達核心，西新商圈生活機能強，百道海濱氛圍佳，明星學校林立極具家庭吸引力。</div>
+    <div class="fk-pros-cons">
+      <div class="fk-pros">
+        <div class="fk-pc-title">優勢</div>
+        <div class="fk-item">地鐵機場線無縫接軌天神、博多與福岡機場</div>
+        <div class="fk-item">修猷館高校等明星學區，未來轉手性與保值性極高</div>
+        <div class="fk-item">西新商店街提供豐富食材與平價飲食，極符合台灣習慣</div>
+      </div>
+      <div class="fk-cons">
+        <div class="fk-pc-title">風險</div>
+        <div class="fk-item">西新核心區預售屋單價高，可能超出3,000萬預算</div>
+        <div class="fk-item">早良區南北狹長，遠離地鐵站的區域機能較差</div>
+      </div>
+    </div>
+    <div class="fk-budget-box"><strong>3,000万円 建議：</strong>3,000萬預算建議鎖定室見站周邊預售屋（如2K-2LDK），或藤崎/室見15年內中古公寓，兼顧生活品質與預算。</div>
+    <div class="fk-ai-footer">
+      <span>🤖 房價為 AI 推估（非即時實價，僅供長期規劃參考），實際行情請向當地仲介確認</span>
+      <span class="fk-next">▶ 下期：第19期・城區：學術與文青交織的宜居地帶</span>
+    </div>
+  </div>
+</div>
+    <!-- FK_CARD_END -->
+    <div class="fk-history">
+      <!-- FK_HIST_START -->
+      <div class="fk-hist-entry" id="fk-hist-17">
+        <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-17')">
+          <span class="fk-hist-edition">第 17 期</span>
+          <span class="fk-hist-name">中央區</span>
+          <span class="fk-hist-date">2026-12-01</span>
+          <span class="fk-hist-toggle" id="fk-hist-17-toggle">▶</span>
+        </div>
+        <div class="fk-hist-detail" id="fk-hist-17-detail">
+<div class="fk-report-wrap">
+  <div class="fk-header">
+    <div>
       <div class="fk-edition">第 17 期</div>
       <div class="fk-district-name">中央區</div>
     </div>
@@ -3977,9 +4109,8 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
     </div>
   </div>
 </div>
-    <!-- FK_CARD_END -->
-    <div class="fk-history">
-      <!-- FK_HIST_START -->
+        </div>
+      </div>
       <div class="fk-hist-entry" id="fk-hist-16">
         <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-16')">
           <span class="fk-hist-edition">第 16 期</span>
