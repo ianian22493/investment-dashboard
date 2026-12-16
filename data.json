@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-16 20:04",
+  "updated_at": "2026-12-17 01:32",
   "us": {
     "AMZN": {
-      "price": 250.87,
-      "change": 0.87,
-      "pct": 0.35,
-      "state": "PRE"
+      "price": 248.1,
+      "change": -1.9288,
+      "pct": -0.77,
+      "state": "REGULAR"
     },
     "CAVA": {
-      "price": 55.99,
-      "change": -2.19,
-      "pct": -3.76,
-      "state": "PRE"
+      "price": 55.07,
+      "change": -0.92,
+      "pct": -1.64,
+      "state": "REGULAR"
     },
     "CELH": {
-      "price": 34.66,
-      "change": 0.1467,
-      "pct": 0.43,
-      "state": "PRE"
+      "price": 34.14,
+      "change": -0.4229,
+      "pct": -1.22,
+      "state": "REGULAR"
     },
     "DRAM": {
-      "price": 38.5,
-      "change": 0.153,
-      "pct": 0.4,
-      "state": "PRE"
+      "price": 40.18,
+      "change": 2.059,
+      "pct": 5.4,
+      "state": "REGULAR"
     },
     "GOOGL": {
-      "price": 262.57,
-      "change": 1.67,
-      "pct": 0.64,
-      "state": "PRE"
+      "price": 262.51,
+      "change": 1.51,
+      "pct": 0.58,
+      "state": "REGULAR"
     },
     "MSFT": {
-      "price": 422.28,
-      "change": 1.03,
-      "pct": 0.24,
-      "state": "PRE"
+      "price": 423.24,
+      "change": 2.5945,
+      "pct": 0.62,
+      "state": "REGULAR"
     },
     "NVDA": {
-      "price": 119.22,
-      "change": 1.5035,
-      "pct": 1.28,
-      "state": "PRE"
+      "price": 119.78,
+      "change": 1.45,
+      "pct": 1.23,
+      "state": "REGULAR"
     },
     "ONDS": {
-      "price": 3.63,
-      "change": 0.04,
-      "pct": 1.11,
-      "state": "PRE"
+      "price": 3.6,
+      "change": -0.005,
+      "pct": -0.14,
+      "state": "REGULAR"
     },
     "RBRK": {
-      "price": 106.78,
-      "change": 1.02,
-      "pct": 0.96,
-      "state": "PRE"
+      "price": 112.04,
+      "change": 5.04,
+      "pct": 4.71,
+      "state": "REGULAR"
     },
     "SOUN": {
-      "price": 2.36,
-      "change": -0.0084,
-      "pct": -0.35,
-      "state": "PRE"
+      "price": 2.27,
+      "change": -0.09,
+      "pct": -3.81,
+      "state": "REGULAR"
     },
     "TSLA": {
-      "price": 366.18,
-      "change": 1.38,
-      "pct": 0.38,
-      "state": "PRE"
+      "price": 361.73,
+      "change": -3.17,
+      "pct": -0.87,
+      "state": "REGULAR"
     },
     "ZS": {
-      "price": 258.48,
-      "change": -0.04,
-      "pct": -0.02,
-      "state": "PRE"
+      "price": 259.51,
+      "change": -4.4242,
+      "pct": -1.68,
+      "state": "REGULAR"
     },
     "BROS": {
-      "price": 33.05,
-      "change": 0.24,
-      "pct": 0.73,
-      "state": "PRE"
+      "price": 32.34,
+      "change": -0.71,
+      "pct": -2.15,
+      "state": "REGULAR"
     },
     "CRH": {
-      "price": 84.53,
-      "change": -3.69,
-      "pct": -4.18,
-      "state": "PRE"
+      "price": 85.14,
+      "change": 0.605,
+      "pct": 0.72,
+      "state": "REGULAR"
     },
     "AVGO": {
-      "price": 349.95,
-      "change": 2.2893,
-      "pct": 0.66,
-      "state": "PRE"
+      "price": 356.83,
+      "change": 8.0374,
+      "pct": 2.3,
+      "state": "REGULAR"
     },
     "GRAB": {
-      "price": 2.74,
-      "change": 0.0,
-      "pct": 0.0,
-      "state": "PRE"
+      "price": 2.65,
+      "change": -0.0995,
+      "pct": -3.62,
+      "state": "REGULAR"
     },
     "NU": {
-      "price": 12.54,
-      "change": 0.05,
-      "pct": 0.4,
-      "state": "PRE"
+      "price": 12.34,
+      "change": -0.1751,
+      "pct": -1.4,
+      "state": "REGULAR"
     }
   },
   "jpy_twd": 0.2061,
@@ -111,11 +111,6 @@
   "jpy_monthly_estimate": 50000,
   "jpy_taisho_discount": 0.0006,
   "jpy_rate_history": [
-    {
-      "date": "2026-10-08",
-      "buy": 0.2001,
-      "sell": 0.2038
-    },
     {
       "date": "2026-10-09",
       "buy": 0.2001,
@@ -410,15 +405,15 @@
       "date": "2026-12-16",
       "buy": 0.2024,
       "sell": 0.2061
+    },
+    {
+      "date": "2026-12-17",
+      "buy": 0.2024,
+      "sell": 0.2061
     }
   ],
   "usd_twd": 33.1184,
   "portfolio_history": [
-    {
-      "date": "2026-09-03",
-      "us": 459867,
-      "total": 459867
-    },
     {
       "date": "2026-09-04",
       "us": 474450,
@@ -863,6 +858,11 @@
       "date": "2026-12-16",
       "us": 470527,
       "total": 470527
+    },
+    {
+      "date": "2026-12-17",
+      "us": 470502,
+      "total": 470502
     }
   ],
   "holdings": {
