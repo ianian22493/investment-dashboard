@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:22",
+  "updated_at": "2026-12-16 20:04",
   "us": {
     "AMZN": {
       "price": 250.87,
@@ -51,8 +51,8 @@
     },
     "RBRK": {
       "price": 106.78,
-      "change": 6.15,
-      "pct": 6.11,
+      "change": 1.02,
+      "pct": 0.96,
       "state": "PRE"
     },
     "SOUN": {
@@ -69,14 +69,14 @@
     },
     "ZS": {
       "price": 258.48,
-      "change": 7.48,
-      "pct": 2.98,
+      "change": -0.04,
+      "pct": -0.02,
       "state": "PRE"
     },
     "BROS": {
       "price": 33.05,
-      "change": 0.38,
-      "pct": 1.16,
+      "change": 0.24,
+      "pct": 0.73,
       "state": "PRE"
     },
     "CRH": {
@@ -93,8 +93,8 @@
     },
     "GRAB": {
       "price": 2.74,
-      "change": -0.0699,
-      "pct": -2.49,
+      "change": 0.0,
+      "pct": 0.0,
       "state": "PRE"
     },
     "NU": {
