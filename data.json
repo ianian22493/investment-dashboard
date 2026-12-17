@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:39",
+  "updated_at": "2026-12-17 14:53",
   "us": {
     "AMZN": {
       "price": 250.29,
@@ -51,8 +51,8 @@
     },
     "RBRK": {
       "price": 113.48,
-      "change": 6.47,
-      "pct": 6.05,
+      "change": 6.48,
+      "pct": 6.06,
       "state": "CLOSED"
     },
     "SOUN": {
@@ -104,9 +104,9 @@
       "state": "CLOSED"
     }
   },
-  "jpy_twd": 0.2061,
-  "jpy_buy": 0.2024,
-  "jpy_sell": 0.2061,
+  "jpy_twd": 0.2064,
+  "jpy_buy": 0.2027,
+  "jpy_sell": 0.2064,
   "jpy_savings": 800000,
   "jpy_monthly_estimate": 50000,
   "jpy_taisho_discount": 0.0006,
@@ -408,8 +408,8 @@
     },
     {
       "date": "2026-12-17",
-      "buy": 0.2024,
-      "sell": 0.2061
+      "buy": 0.2027,
+      "sell": 0.2064
     }
   ],
   "usd_twd": 33.0897,
