@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:28",
+  "updated_at": "2026-12-22 15:18",
   "us": {
     "AMZN": {
       "price": 269.62,
@@ -104,9 +104,9 @@
       "state": "CLOSED"
     }
   },
-  "jpy_twd": 0.2064,
-  "jpy_buy": 0.2027,
-  "jpy_sell": 0.2064,
+  "jpy_twd": 0.2071,
+  "jpy_buy": 0.2035,
+  "jpy_sell": 0.2071,
   "jpy_savings": 800000,
   "jpy_monthly_estimate": 50000,
   "jpy_taisho_discount": 0.0006,
@@ -408,8 +408,8 @@
     },
     {
       "date": "2026-12-22",
-      "buy": 0.2027,
-      "sell": 0.2064
+      "buy": 0.2035,
+      "sell": 0.2071
     }
   ],
   "usd_twd": 33.0439,
