@@ -3859,6 +3859,138 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
 <div class="fk-report-wrap">
   <div class="fk-header">
     <div>
+      <div class="fk-edition">第 19 期</div>
+      <div class="fk-district-name">博多區</div>
+    </div>
+    <div class="fk-header-date">2026-12-29</div>
+  </div>
+  <div class="fk-spots-grid">
+    <div class="fk-spot">
+      <div class="fk-spot-num">01</div>
+      <div class="fk-spot-name">博多站周邊</div>
+      <div class="fk-spot-note">交通核心繁華區，資產保值與抗跌性最強</div>
+      <div class="fk-spot-price">4,200万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">02</div>
+      <div class="fk-spot-name">東比恵</div>
+      <div class="fk-spot-note">鄰近機場與博多站，性價比高且租客穩定</div>
+      <div class="fk-spot-price">3,100万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+    <div class="fk-spot">
+      <div class="fk-spot-num">03</div>
+      <div class="fk-spot-name">千代</div>
+      <div class="fk-spot-note">價格相對親民，周邊再開發潛力大</div>
+      <div class="fk-spot-price">2,600万円〜</div>
+      <div class="fk-spot-type">70㎡ 參考價格</div>
+    </div>
+  </div>
+    <div class="fk-charts-row">
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">📈 近5年均價走勢（萬円/㎡）</div>
+        <canvas id="fkTrendChart19" height="180"></canvas>
+      </div>
+      <div class="fk-chart-box">
+        <div class="fk-chart-title">🏘 推薦地段 70㎡ 參考價（萬円）</div>
+        <canvas id="fkSpotChart19" height="180"></canvas>
+      </div>
+    </div>
+    <script>
+    window.__fkCharts = window.__fkCharts || {};
+    window.__fkCharts["fkTrendChart19"] = {
+      type: "line",
+      data: { labels: ["2020", "2021", "2022", "2023", "2024"], datasets: [{
+        label: "均價（萬円/㎡）", data: [45, 49, 53, 58, 62],
+        borderColor: "#388bfd", backgroundColor: "rgba(56,139,253,0.12)",
+        tension: 0.3, fill: true, pointRadius: 4, pointBackgroundColor: "#388bfd"
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" }, beginAtZero: false } } }
+    };
+    window.__fkCharts["fkSpotChart19"] = {
+      type: "bar",
+      data: { labels: ["\u535a\u591a\u7ad9\u5468\u908a", "\u6771\u6bd4\u6075", "\u5343\u4ee3"], datasets: [{
+        label: "70㎡（萬円）", data: [4200, 3100, 2600],
+        backgroundColor: ["rgba(56,139,253,0.7)","rgba(63,185,80,0.7)","rgba(210,153,34,0.7)"],
+        borderRadius: 6
+      }]},
+      options: { responsive: true, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: "#8b949e" }, grid: { display: false } },
+                   y: { ticks: { color: "#8b949e" }, grid: { color: "rgba(139,148,158,0.15)" },
+                         min: Math.max(0, Math.min(...[4200, 3100, 2600]) - 500) } } }
+    };
+    (function(){
+      ["fkTrendChart19", "fkSpotChart19"].forEach(function(id) {
+        var c = document.getElementById(id);
+        if (c && !Chart.getChart(c)) new Chart(c, window.__fkCharts[id]);
+      });
+    })();
+    </script>
+    <div class="fk-presale-section">
+      <div class="fk-section-label">🏗 預售屋動態</div>
+      <div class="fk-presale-grid">
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">MJR博多Japanesque</span>
+          <span class="fk-presale-status fk-status-sale">銷售中</span>
+        </div>
+        <div class="fk-presale-loc">📍 博多站・徒步10分</div>
+        <div class="fk-presale-price">💴 3,200〜4,500 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2025年03月預定</div>
+        <div class="fk-presale-note">大型鐵道公司開發案，徒步圈機能完善</div>
+      </div>
+      <div class="fk-presale-card">
+        <div class="fk-presale-header">
+          <span class="fk-presale-name">Open Residencia東比恵</span>
+          <span class="fk-presale-status fk-status-soon">即將登場</span>
+        </div>
+        <div class="fk-presale-loc">📍 東比恵站・徒步5分</div>
+        <div class="fk-presale-price">💴 2,800〜3,600 萬円</div>
+        <div class="fk-presale-delivery">🗓 交屋：2025年08月預定</div>
+        <div class="fk-presale-note">緊鄰地下鐵，適合小家庭與單身貴族</div>
+      </div>
+      </div>
+      <div class="fk-presale-note-row">💡 預售屋比中古屋貴約25-30%，博多站周邊預售極搶手，自住建議優先考慮優質中古屋。</div>
+    </div>
+  <div class="fk-ai-section">
+    <div class="fk-ai-lead">擁有博多站與機場便利交通，百貨大樓林立，生活機能極佳，租屋需求強勁且保值性高。</div>
+    <div class="fk-pros-cons">
+      <div class="fk-pros">
+        <div class="fk-pc-title">優勢</div>
+        <div class="fk-item">直飛福岡機場後可迅速抵達，對台往返極為便利</div>
+        <div class="fk-item">出租市場極龐大，若未來返台亦可轉為高收益租屋</div>
+        <div class="fk-item">博多站再開發計畫推進中，長期資產增值空間大</div>
+      </div>
+      <div class="fk-cons">
+        <div class="fk-pc-title">風險</div>
+        <div class="fk-item">主要幹道與鐵道旁建案噪音影響較大，需注意隔音</div>
+        <div class="fk-item">部分區域如住吉或千代，夜晚環境較複雜需評估</div>
+      </div>
+    </div>
+    <div class="fk-budget-box"><strong>3,000万円 建議：</strong>3,000萬預算在博多站核心難買新築，建議看東比恵或千代區域，或轉戰15年內2LDK中古公寓更高坪效。</div>
+    <div class="fk-ai-footer">
+      <span>🤖 房價為 AI 推估（非即時實價，僅供長期規劃參考），實際行情請向當地仲介確認</span>
+      <span class="fk-next">▶ 下期：第20期・西區（姪濱・九大學研都市）</span>
+    </div>
+  </div>
+</div>
+    <!-- FK_CARD_END -->
+    <div class="fk-history">
+      <!-- FK_HIST_START -->
+      <div class="fk-hist-entry" id="fk-hist-18">
+        <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-18')">
+          <span class="fk-hist-edition">第 18 期</span>
+          <span class="fk-hist-name">早良區</span>
+          <span class="fk-hist-date">2026-12-15</span>
+          <span class="fk-hist-toggle" id="fk-hist-18-toggle">▶</span>
+        </div>
+        <div class="fk-hist-detail" id="fk-hist-18-detail">
+<div class="fk-report-wrap">
+  <div class="fk-header">
+    <div>
       <div class="fk-edition">第 18 期</div>
       <div class="fk-district-name">早良區</div>
     </div>
@@ -3977,9 +4109,8 @@ RSI = 100 − 100 ÷ (1 + 12.90) = 100 − 7.2 = <strong style="color:var(--red)
     </div>
   </div>
 </div>
-    <!-- FK_CARD_END -->
-    <div class="fk-history">
-      <!-- FK_HIST_START -->
+        </div>
+      </div>
       <div class="fk-hist-entry" id="fk-hist-17">
         <div class="fk-hist-compact" onclick="toggleFkHist('fk-hist-17')">
           <span class="fk-hist-edition">第 17 期</span>
