@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:45",
+  "updated_at": "2027-01-01 15:52",
   "us": {
     "AMZN": {
       "price": 270.02,
@@ -14,9 +14,9 @@
       "state": "CLOSED"
     },
     "CELH": {
-      "price": 31.91,
-      "change": -0.6821,
-      "pct": -2.09,
+      "price": 31.92,
+      "change": -0.6771,
+      "pct": -2.08,
       "state": "CLOSED"
     },
     "DRAM": {
@@ -861,8 +861,8 @@
     },
     {
       "date": "2027-01-01",
-      "us": 523127,
-      "total": 523127
+      "us": 523132,
+      "total": 523132
     }
   ],
   "holdings": {
